@@ -1,6 +1,6 @@
 # Path4Paws
 
-A street animal rescue and adoption website.
+A  animal rescue and adoption website.
 
 ## Overview
 
