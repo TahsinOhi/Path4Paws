@@ -11,7 +11,7 @@ Injured or endangered street cats and dogs often get no help because people do n
 | Part | Technology |
 |---|---|
 | Frontend | React |
-| Backend | Node.js (Express) |
+| Backend | Laravel |
 | Database | PostgreSQL |
 
 ## Database
